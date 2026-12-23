@@ -12,4 +12,4 @@ TZ_OFFSET_MINUTES = "480"
 [[d1_databases]]
 binding = "DB"
 database_name = "eyetimer-db"
-database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
+database_id = "f0419187-25fa-494b-a520-a94af685b215"
