@@ -59,7 +59,7 @@ class EyeSettings {
     this.heartbeatIntervalSec = 30,
     this.reminderLevel = ReminderLevel.strong,
     this.autoStartRest = false,
-    this.serverUrl = '',
+    this.serverUrl = 'https://eyetimer-sync.shiyi-eyetimer.workers.dev',
     this.apiToken = '',
     this.userId = 'default',
     this.deviceId = '',

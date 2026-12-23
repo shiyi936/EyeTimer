@@ -79,7 +79,8 @@ class StorageService {
       heartbeatIntervalSec: prefs.getInt(_kHeartbeatSec) ?? 30,
       reminderLevel: parseReminderLevel(prefs.getString(_kReminderLevel)),
       autoStartRest: prefs.getBool(_kAutoStartRest) ?? false,
-      serverUrl: prefs.getString(_kServerUrl) ?? '',
+      serverUrl: prefs.getString(_kServerUrl) ??
+          'https://eyetimer-sync.shiyi-eyetimer.workers.dev',
       apiToken: prefs.getString(_kApiToken) ?? '',
       userId: prefs.getString(_kUserId) ?? 'default',
       deviceId: deviceId,
