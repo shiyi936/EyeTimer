@@ -2,6 +2,7 @@
 server/node_modules/
 server/.wrangler/
 server/.dev.vars
+server-local/data/
 
 # Flutter
 app/.dart_tool/

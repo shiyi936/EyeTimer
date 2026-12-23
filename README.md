@@ -32,7 +32,17 @@ E:\反重力\EyeTimer
 
 ---
 
-## 第一步：部署免费云端（Cloudflare Workers + D1）
+## 第零步（免 Cloudflare、国内直连即用）：本地局域网同步服务
+
+如果暂时无法登录 Cloudflare 或不想折腾云端部署，直接双击项目根目录的 **[启动本地同步服务.bat](启动本地同步服务.bat)** 即可：
+
+- 本机浏览器打开 `http://127.0.0.1:8787` 就是完整护眼看板。
+- 同一 Wi-Fi 下的 **iPhone / iPad**（浏览器、快捷指令或 `.ipa` 客户端）填终端打印的局域网地址（例如 `http://192.168.x.x:8787`），即可多端累计用眼时长。
+- 数据自动保存在 `server-local/data/state.json`，重启服务不丢失。
+
+---
+
+## 第一步：部署免费云端（Cloudflare Workers + D1，可选）
 
 1. 安装依赖并登录 Cloudflare：
    ```powershell
