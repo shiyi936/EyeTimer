@@ -72,7 +72,8 @@ jobs:
           path: EyeTimer-Windows.zip
 
   build-ios-ipa:
-    runs-on: macos-latest
+    runs-on: macos-15
+    timeout-minutes: 25
     defaults:
       run:
         working-directory: app
