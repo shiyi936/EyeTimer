@@ -1,0 +1,17 @@
+# Node / Wrangler
+server/node_modules/
+server/.wrangler/
+server/.dev.vars
+
+# Flutter
+app/.dart_tool/
+app/.flutter-plugins
+app/.flutter-plugins-dependencies
+app/build/
+app/.packages
+
+# Outputs & OS
+*.ipa
+*.zip
+.DS_Store
+Thumbs.db

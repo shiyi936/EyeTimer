@@ -1,0 +1,15 @@
+name = "eyetimer-sync"
+main = "src/index.ts"
+compatibility_date = "2025-01-01"
+
+[vars]
+# 可选：留空表示不启用鉴权；如需保护个人接口，请使用 `wrangler secret put API_TOKEN` 设置
+DEFAULT_USER_ID = "default"
+TZ_OFFSET_MINUTES = "480"
+
+# 部署前请先执行：npx wrangler d1 create eyetimer-db
+# 然后将输出的 database_id 填入下方
+[[d1_databases]]
+binding = "DB"
+database_name = "eyetimer-db"
+database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
